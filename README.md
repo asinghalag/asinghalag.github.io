@@ -27,3 +27,7 @@ python -m http.server 8000
 Visit `http://localhost:8000`.
 
 [GitHub profile](https://github.com/asinghalag)
+
+## Attribution
+
+The website is based on [Varad Bhogayata’s portfolio template](https://github.com/varadbhogayata/varadbhogayata.github.io), adapted for my own engineering case studies.
